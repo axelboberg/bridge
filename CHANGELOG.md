@@ -22,6 +22,8 @@
 - Updated dependencies
 - Updated to Electron 45
 - Redesigned the play and stop buttons
+### Fixed
+- An issue where tab names could overflow
 
 ## 1.0.3
 ### Added
