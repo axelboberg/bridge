@@ -17,6 +17,7 @@
 - The ability to change input controls for a specific type using ui.control
 - The palette can now interact directly with the agent
 - The ability to have multiple sessions in the agent
+- The agent can now modify layouts
 ### Changed
 - Updated dependencies
 - Updated to Electron 45
